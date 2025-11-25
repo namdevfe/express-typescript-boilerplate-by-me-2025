@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    // File layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Node + CommonJS
+    "target": "ES2019",
+    "module": "commonjs",
+    "moduleResolution": "node",
+
+    // Kiểu & lib
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"],
+
+    // Alias ~/
+    "baseUrl": "./src",
+    "paths": {
+      "~/*": ["*"]
+    },
+
+    // Dùng Babel để build nên TS chỉ cần check type
+    "noEmit": true
+  },
+  "include": ["src/**/*"]
+}
